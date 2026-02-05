@@ -1,0 +1,178 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b74de">
+  <meta name="description" content="About Sooptha A D - Full Stack Developer">
+  <meta name="msapplication-tap-highlight" content="no">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  <title>About - Sooptha A D</title>
+
+  <style>
+    /* Perfect round profile image */
+    .profile-img-wrapper {
+      width: 220px;       /* fixed width */
+      height: 220px;      /* fixed height (same as width for perfect circle) */
+      border-radius: 50%; /* makes it round */
+      overflow: hidden;   /* hide any overflowing part of image */
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      display: inline-block;
+      margin: 0 auto;     /* center on small screens */
+    }
+
+    .profile-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover; /* ensures image fills the circle without stretching */
+    }
+  </style>
+</head>
+
+<body style="font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #f5f7fb 0%, #e8f0ff 100%); background-attachment: fixed; min-height: 100vh;">
+
+<header class="sticky-top bg-white shadow-sm">
+  <nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand fw-bold text-primary" href="/">Sooptha A D</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="/about/">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="/skills/">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="/projects/">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="/resume/">Resume</a></li>
+          <li class="nav-item"><a class="nav-link" href="/contact/">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main class="py-5">
+  <div class="container">
+
+    <!-- Profile Intro -->
+    <div class="row align-items-center mb-5">
+      <div class="col-md-4 text-center">
+        <div class="profile-img-wrapper">
+          <img src="{% static 'images/profile.jpg' %}" 
+               class="profile-img" 
+               alt="Sooptha Photo">
+        </div>
+      </div>
+      <div class="col-md-8">
+        <h1 class="fw-bold">About Me</h1>
+        <p class="lead">
+          I’m <strong>Sooptha A D</strong>, a passionate Computer Science Engineering student and Full Stack Web Development enthusiast.
+        </p>
+        <p>
+          I enjoy building responsive, accessible, and user-friendly web applications. My goal is to combine design thinking with technical skills to create digital experiences that are both functional and beautiful.
+        </p>
+      </div>
+    </div>
+
+    <!-- Education -->
+    <div class="card p-4 mb-4 shadow-sm">
+      <h3 class="fw-bold text-primary">🎓 Education</h3>
+      
+      <div class="mb-4">
+        <h5 class="fw-bold">B.E. in Computer Science Engineering</h5>
+        <p class="text-muted mb-1">Adichunchanagiri Institute of Technology, Chikkamagaluru</p>
+        <p class="text-muted mb-0">3rd Year Student | Branch: CSE</p>
+        <p class="fw-bold text-success mt-2">CGPA: <span class="badge bg-primary">8.5/10</span></p>
+      </div>
+
+      <div class="mb-4">
+        <h5 class="fw-bold">Pre-University (PU)</h5>
+        <p class="text-muted mb-0">G P U C Thirthahalli</p>
+        <p class="fw-bold text-success mt-2">Score: <span class="badge bg-primary">87/100</span></p>
+      </div>
+
+      <div class="mb-4">
+        <h5 class="fw-bold">High School (8th - 10th)</h5>
+        <p class="text-muted mb-0">G H S Kudumallige</p>
+        <p class="fw-bold text-success mt-2">Score (10th): <span class="badge bg-primary">95/100</span></p>
+      </div>
+
+      <div>
+        <h5 class="fw-bold">Primary School (1st - 7th)</h5>
+        <p class="text-muted mb-0">G H P S Kurunimakki</p>
+      </div>
+    </div>
+
+    <!-- What I Do -->
+    <div class="card p-4 mb-4 shadow-sm">
+      <h3 class="fw-bold text-primary">💻 What I Do</h3>
+      <p>
+        I develop full-stack web applications using Django, Python, and modern frontend technologies. 
+        I focus on writing clean code, designing intuitive user interfaces, and ensuring performance optimization.
+      </p>
+    </div>
+
+    <!-- Strengths -->
+    <div class="card p-4 mb-4 shadow-sm">
+      <h3 class="fw-bold text-primary">🚀 Strengths</h3>
+      <ul>
+        <li>Strong problem-solving skills</li>
+        <li>Quick learner and adaptable</li>
+        <li>Team collaboration and communication</li>
+        <li>Attention to detail</li>
+        <li>Passion for continuous learning</li>
+      </ul>
+    </div>
+
+    <!-- Interests -->
+    <div class="card p-4 shadow-sm">
+      <h3 class="fw-bold text-primary">🌟 Interests</h3>
+      <p>
+        Apart from coding, I enjoy learning about new technologies, UI/UX design trends, and improving my development workflow. 
+        I also love exploring creative ideas that combine technology with real-world problem solving.
+      </p>
+    </div>
+
+  </div>
+</main>
+
+<footer class="bg-dark text-white py-5 mt-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-4 mb-4">
+        <h5 class="fw-bold mb-3">Sooptha A D</h5>
+        <p>Full Stack Web Developer | Portfolio 2026</p>
+      </div>
+      <div class="col-lg-4 mb-4">
+        <h5 class="fw-bold mb-3">Contact</h5>
+        <p><a href="tel:+917795806421" class="text-white-50 text-decoration-none">+91 7795806421</a></p>
+        <p><a href="mailto:soopthas@gmail.com" class="text-white-50 text-decoration-none">soopthas@gmail.com</a></p>
+      </div>
+      <div class="col-lg-4 mb-4">
+        <h5 class="fw-bold mb-3">Follow</h5>
+        <p>
+          <a href="https://www.linkedin.com/in/sooptha-a-d-ab9931374?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="text-white-50 text-decoration-none me-3" target="_blank">LinkedIn</a>
+          <a href="https://instagram.com/Sooptha_gowda" class="text-white-50 text-decoration-none" target="_blank">Instagram</a>
+        </p>
+      </div>
+    </div>
+    <hr class="my-4">
+    <p class="text-center text-white-50">&copy; 2026 Sooptha A D. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{% static 'js/main.js' %}"></script>
+</body>
+</html>

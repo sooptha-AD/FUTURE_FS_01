@@ -1,0 +1,15 @@
+Sooptha A D — Resume (placeholder)
+
+Contact: sooptha@example.com
+
+Experience:
+- Full Stack Web Development Intern — Company Name — Dates
+
+Education:
+- B.Sc. Computer Science — University Name — Expected Year
+
+Skills:
+- HTML, CSS, JavaScript, Python, Django, Git, SQL
+
+Notes:
+- This is a placeholder resume. Replace with a real PDF at `static/resume.pdf` to provide a proper formatted resume.

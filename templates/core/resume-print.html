@@ -1,0 +1,428 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sooptha A D - Professional Resume</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #2c3e50;
+      background: linear-gradient(135deg, #f5f7fb 0%, #e8f0ff 100%);
+      background-attachment: fixed;
+      padding: 20px;
+    }
+
+    @media print {
+      body {
+        padding: 0;
+      }
+      .no-print {
+        display: none;
+      }
+    }
+
+    .container {
+      max-width: 850px;
+      margin: 0 auto;
+      background: white;
+      padding: 40px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Header */
+    .header {
+      text-align: center;
+      border-bottom: 3px solid #0b74de;
+      padding-bottom: 20px;
+      margin-bottom: 25px;
+    }
+
+    .header h1 {
+      font-size: 32px;
+      font-weight: 700;
+      color: #0b74de;
+      margin-bottom: 5px;
+    }
+
+    .header p {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 8px;
+    }
+
+    .contact-info {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      margin-top: 10px;
+    }
+
+    .contact-info span {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    /* Section */
+    .section {
+      margin-bottom: 25px;
+    }
+
+    .section-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: #0b74de;
+      text-transform: uppercase;
+      border-bottom: 2px solid #0b74de;
+      padding-bottom: 8px;
+      margin-bottom: 12px;
+      letter-spacing: 1px;
+    }
+
+    .entry {
+      margin-bottom: 16px;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 4px;
+    }
+
+    .entry-title {
+      font-weight: 700;
+      font-size: 14px;
+      color: #2c3e50;
+    }
+
+    .entry-meta {
+      font-size: 12px;
+      color: #0b74de;
+      font-weight: 600;
+    }
+
+    .entry-subtitle {
+      font-size: 13px;
+      color: #666;
+      font-style: italic;
+      margin-bottom: 6px;
+    }
+
+    .entry-description {
+      font-size: 12px;
+      color: #333;
+      line-height: 1.5;
+    }
+
+    .entry-description ul {
+      margin-left: 20px;
+      margin-top: 6px;
+    }
+
+    .entry-description li {
+      margin-bottom: 4px;
+    }
+
+    /* Skills Grid */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+
+    .skill-category {
+      font-weight: 600;
+      font-size: 12px;
+      color: #0b74de;
+    }
+
+    .skill-list {
+      font-size: 12px;
+      color: #333;
+    }
+
+    /* Badges */
+    .badge {
+      display: inline-block;
+      background: #e0ecff;
+      color: #0b74de;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 11px;
+      margin-right: 6px;
+      margin-bottom: 6px;
+      font-weight: 500;
+    }
+
+    .score-badge {
+      display: inline-block;
+      background: #0b74de;
+      color: white;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 600;
+      margin-left: 8px;
+    }
+
+    .download-btn {
+      display: inline-block;
+      background: #0b74de;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 20px;
+      border: none;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .download-btn:hover {
+      background: #095ab0;
+    }
+
+    .text-center {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<div class="no-print" style="text-align: center; margin-bottom: 20px;">
+  <button class="download-btn" onclick="window.print()">📥 Download as PDF (Print)</button>
+</div>
+
+<div class="container">
+  
+  <!-- Header -->
+  <div class="header">
+    <h1>SOOPTHA A D</h1>
+    <p>Full Stack Web Developer | CSE Student</p>
+    <div class="contact-info">
+      <span>📧 soopthas@gmail.com</span>
+      <span>📱 +91 7795806421</span>
+      <span>🔗 linkedin.com/in/sooptha-a-d-ab9931374</span>
+      <span>📷 @Sooptha_gowda</span>
+    </div>
+  </div>
+
+  <!-- Professional Summary -->
+  <div class="section">
+    <div class="section-title">Professional Summary</div>
+    <p style="font-size: 13px; color: #333; line-height: 1.6;">
+      Motivated Computer Science Engineering student and Full Stack Web Development enthusiast with hands-on experience building responsive and user-friendly web applications. Strong understanding of front-end and back-end technologies with a passion for clean code, performance, and accessibility. Seeking internship and project opportunities to apply technical skills and contribute to innovative web solutions.
+    </p>
+  </div>
+
+  <!-- Education -->
+  <div class="section">
+    <div class="section-title">Education</div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <div>
+          <div class="entry-title">B.E. in Computer Science Engineering</div>
+          <div class="entry-subtitle">Adichunchanagiri Institute of Technology, Chikkamagaluru</div>
+        </div>
+        <div class="entry-meta">2023 - 2026 (3rd Year)</div>
+      </div>
+      <div class="entry-description">
+        <strong>CGPA: <span class="score-badge">8.5/10</span></strong>
+        <p style="margin-top: 6px;">Relevant coursework: Web Development, DBMS, Software Engineering, Data Structures, Web Technologies</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <div>
+          <div class="entry-title">Pre-University (PU)</div>
+          <div class="entry-subtitle">G P U C Thirthahalli</div>
+        </div>
+      </div>
+      <div class="entry-description">
+        Score: <span class="score-badge">87/100</span>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <div>
+          <div class="entry-title">High School (10th Standard)</div>
+          <div class="entry-subtitle">G H S Kudumallige</div>
+        </div>
+      </div>
+      <div class="entry-description">
+        Score: <span class="score-badge">95/100</span>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <div>
+          <div class="entry-title">Primary School (1st - 7th)</div>
+          <div class="entry-subtitle">G H P S Kurunimakki</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Technical Skills -->
+  <div class="section">
+    <div class="section-title">Technical Skills</div>
+    <div class="skills-grid">
+      <div>
+        <div class="skill-category">Frontend Development</div>
+        <div class="skill-list">
+          <div class="badge">HTML5</div>
+          <div class="badge">CSS3</div>
+          <div class="badge">JavaScript</div>
+          <div class="badge">React</div>
+          <div class="badge">Bootstrap</div>
+        </div>
+      </div>
+      <div>
+        <div class="skill-category">Backend Development</div>
+        <div class="skill-list">
+          <div class="badge">Python</div>
+          <div class="badge">Django</div>
+          <div class="badge">Node.js</div>
+          <div class="badge">REST APIs</div>
+        </div>
+      </div>
+      <div>
+        <div class="skill-category">Database</div>
+        <div class="skill-list">
+          <div class="badge">MySQL</div>
+          <div class="badge">PostgreSQL</div>
+          <div class="badge">MongoDB</div>
+          <div class="badge">SQLite</div>
+        </div>
+      </div>
+      <div>
+        <div class="skill-category">Tools & Technologies</div>
+        <div class="skill-list">
+          <div class="badge">Git/GitHub</div>
+          <div class="badge">VS Code</div>
+          <div class="badge">Figma</div>
+          <div class="badge">Responsive Design</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Projects -->
+  <div class="section">
+    <div class="section-title">Projects</div>
+
+    <div class="entry">
+      <div class="entry-title">Personal Professional Portfolio Website</div>
+      <div class="entry-subtitle">HTML5, CSS3, JavaScript, Bootstrap | Interactive resume & portfolio showcase</div>
+      <div class="entry-description">
+        <ul>
+          <li>Built responsive portfolio website with Bootstrap 5 framework</li>
+          <li>Implemented contact form with email notification functionality</li>
+          <li>SEO-friendly structure with proper meta tags and semantic HTML</li>
+          <li>Integrated LinkedIn and social media links for professional presence</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title">Client Lead Management System (Mini CRM)</div>
+      <div class="entry-subtitle">Node.js, Express, React, MongoDB | Lead management and tracking</div>
+      <div class="entry-description">
+        <ul>
+          <li>Developed full-stack CRM application for managing client leads</li>
+          <li>Implemented CRUD operations for lead management</li>
+          <li>Features: lead listing, status updates (new/contacted/converted), notes & follow-ups</li>
+          <li>Secure admin access and comprehensive dashboard</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title">Local Business Website</div>
+      <div class="entry-subtitle">HTML5, CSS3, JavaScript, WordPress | Professional business website</div>
+      <div class="entry-description">
+        <ul>
+          <li>Designed and developed professional website for local business</li>
+          <li>Service showcase, appointment booking, and customer testimonials</li>
+          <li>SEO optimization and mobile-responsive design</li>
+          <li>Business growth focused with conversion optimization</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Experience -->
+  <div class="section">
+    <div class="section-title">Professional Experience</div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <div>
+          <div class="entry-title">Full Stack Web Development Intern</div>
+          <div class="entry-subtitle">Currently Seeking Opportunities</div>
+        </div>
+        <div class="entry-meta">2025 - Present</div>
+      </div>
+      <div class="entry-description">
+        <ul>
+          <li>Building dynamic web applications using Django and React</li>
+          <li>Developing REST APIs for data-driven features</li>
+          <li>Implementing responsive design principles for optimal UX</li>
+          <li>Optimizing application performance and page load speed</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Strengths & Interests -->
+  <div class="section">
+    <div class="section-title">Strengths</div>
+    <div style="font-size: 12px; color: #333;">
+      <div class="badge">Problem-Solving</div>
+      <div class="badge">Quick Learner</div>
+      <div class="badge">Adaptable</div>
+      <div class="badge">Team Collaboration</div>
+      <div class="badge">Communication</div>
+      <div class="badge">Attention to Detail</div>
+      <div class="badge">Continuous Learning</div>
+    </div>
+  </div>
+
+  <!-- Interests -->
+  <div class="section">
+    <div class="section-title">Interests</div>
+    <p style="font-size: 12px; color: #333; line-height: 1.6;">
+      Full Stack Web Development | UI/UX Design | Software Architecture | Cloud Technologies | Open Source Contribution | Learning new frameworks and technologies | Problem-solving through technology
+    </p>
+  </div>
+
+  <div class="text-center no-print" style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #ddd;">
+    <p style="font-size: 12px; color: #999;">Click "Download as PDF" button above or use Ctrl+P / Cmd+P to print/save as PDF</p>
+  </div>
+
+</div>
+
+<script>
+  // Optional: Automatically trigger print dialog on page load
+  // window.print();
+</script>
+
+</body>
+</html>

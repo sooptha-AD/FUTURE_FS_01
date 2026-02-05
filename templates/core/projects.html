@@ -1,0 +1,286 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b74de">
+  <meta name="description" content="Sooptha A D - Projects">
+  <meta name="msapplication-tap-highlight" content="no">
+
+  <title>Projects - Sooptha A D</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+  <style>
+    * { -webkit-tap-highlight-color: transparent; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(135deg, #f5f7fb 0%, #e8f0ff 100%);
+      background-attachment: fixed;
+      color: #1f2937;
+    }
+
+    .projects-hero {
+      background: linear-gradient(135deg, #0b74de, #003f88);
+      color: white;
+      text-align: center;
+      padding: 70px 20px;
+    }
+
+    .projects {
+      padding: 60px 0;
+    }
+
+    .project-card {
+      background: white;
+      border-radius: 14px;
+      padding: 25px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+      transition: 0.3s ease;
+      height: 100%;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 14px 40px rgba(0,0,0,0.1);
+    }
+
+    .tech {
+      display: inline-block;
+      background: #e0ecff;
+      color: #0b74de;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 13px;
+      margin: 3px;
+    }
+
+    .btn-view {
+      margin-top: 10px;
+      padding: 8px 18px;
+      border-radius: 8px;
+      background: #0b74de;
+      color: white;
+      border: none;
+    }
+
+    .btn-view:hover { background: #095ab0; }
+
+    .site-footer {
+      background: #111827;
+      color: #d1d5db;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="sticky-top" style="background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+    <nav class="navbar navbar-expand-lg navbar-light">
+      <div class="container-fluid px-4">
+        <a class="navbar-brand fw-bold" href="/" style="font-size: 1.4rem; color: #0b74de;">
+          Sooptha A D
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="/about/">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="/skills/">Skills</a></li>
+            <li class="nav-item"><a class="nav-link active" href="/projects/">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="/resume/">Resume</a></li>
+            <li class="nav-item"><a class="nav-link" href="/contact/">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+<section class="projects-hero">
+  <h1>My Projects 🚀</h1>
+  <p>Click "View Details" to learn more about each project.</p>
+</section>
+
+<main class="projects">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Project 1 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="project-card">
+          <h3>E-Commerce Platform</h3>
+          <p>Online shopping platform with cart and checkout.</p>
+          <span class="tech">Django</span>
+          <span class="tech">React</span>
+          <span class="tech">Stripe</span>
+          <br>
+          <button class="btn-view" onclick="openProject(
+            'E-Commerce Platform',
+            'A full-stack e-commerce system with product search, cart management, secure checkout, order tracking, and admin dashboard.',
+            'Django, React, PostgreSQL, Stripe'
+          )">View Details</button>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="project-card">
+          <h3>Task Management App</h3>
+          <p>Organize daily tasks with team collaboration.</p>
+          <span class="tech">Django</span>
+          <span class="tech">JavaScript</span>
+          <br>
+          <button class="btn-view" onclick="openProject(
+            'Task Management App',
+            'A productivity tool where users can create tasks, assign deadlines, collaborate with teams, and receive real-time updates.',
+            'Django, JavaScript, SQLite'
+          )">View Details</button>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="project-card">
+          <h3>Portfolio Website</h3>
+          <p>Responsive personal website to showcase work.</p>
+          <span class="tech">HTML</span>
+          <span class="tech">CSS</span>
+          <span class="tech">JavaScript</span>
+          <br>
+          <button class="btn-view" onclick="openProject(
+            'Portfolio Website',
+            'A modern responsive portfolio website featuring smooth scrolling, dark mode, project showcase, and contact form.',
+            'HTML5, CSS3, JavaScript'
+          )">View Details</button>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="project-card">
+          <h3>Personal Professional Portfolio</h3>
+          <p>Interactive resume & portfolio showcase.</p>
+          <span class="tech">HTML</span>
+          <span class="tech">CSS</span>
+          <span class="tech">JavaScript</span>
+          <br>
+          <button class="btn-view" onclick="openProject(
+            'Personal Professional Portfolio Website',
+            'An interactive resume and portfolio website showcasing skills, projects, and professional profile. Features include SEO-friendly structure, contact form with email notifications, and responsive design for all devices.',
+            'HTML5, CSS3, JavaScript, Bootstrap'
+          )">View Details</button>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="project-card">
+          <h3>Client Lead Management CRM</h3>
+          <p>Manage leads from website contact forms.</p>
+          <span class="tech">Node.js</span>
+          <span class="tech">React</span>
+          <span class="tech">MongoDB</span>
+          <br>
+          <button class="btn-view" onclick="openProject(
+            'Client Lead Management System (Mini CRM)',
+            'A professional CRM application for managing client leads generated from website contact forms. Features include lead listing, status updates (new/contacted/converted), notes and follow-ups, secure admin access, and comprehensive dashboard.',
+            'Node.js, Express, React, MongoDB'
+          )">View Details</button>
+        </div>
+      </div>
+
+      <!-- Project 6 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="project-card">
+          <h3>Local Business Website</h3>
+          <p>Professional website for real local business.</p>
+          <span class="tech">HTML</span>
+          <span class="tech">CSS</span>
+          <span class="tech">WordPress</span>
+          <br>
+          <button class="btn-view" onclick="openProject(
+            'Local Business Website & Live Pitch Project',
+            'A professional website built for a real local business. Includes business information, service showcase, appointment booking, and customer testimonials. Designed with SEO optimization and mobile responsiveness to help the business grow and attract more clients.',
+            'HTML5, CSS3, JavaScript, WordPress'
+          )">View Details</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<!-- Modal -->
+<div class="modal fade" id="projectModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content p-4">
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <p><strong>Technologies Used:</strong> <span id="modalTech"></span></p>
+      <button type="button" class="btn btn-secondary mt-3" data-bs-dismiss="modal">Close</button>
+    </div>
+  </div>
+</div>
+
+<footer class="bg-dark text-white py-5 mt-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-4 mb-4">
+        <h5 class="fw-bold mb-3">Sooptha A D</h5>
+        <p>Full Stack Web Developer | Portfolio 2026</p>
+      </div>
+      <div class="col-lg-4 mb-4">
+        <h5 class="fw-bold mb-3">Contact</h5>
+        <p><a href="tel:+917795806421" class="text-white-50 text-decoration-none">+91 7795806421</a></p>
+        <p><a href="mailto:soopthas@gmail.com" class="text-white-50 text-decoration-none">soopthas@gmail.com</a></p>
+      </div>
+      <div class="col-lg-4 mb-4">
+        <h5 class="fw-bold mb-3">Follow</h5>
+        <p>
+          <a href="https://www.linkedin.com/in/sooptha-a-d-ab9931374?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="text-white-50 text-decoration-none me-3" target="_blank">LinkedIn</a>
+          <a href="https://instagram.com/Sooptha_gowda" class="text-white-50 text-decoration-none" target="_blank">Instagram</a>
+        </p>
+      </div>
+    </div>
+    <hr class="my-4">
+    <p class="text-center text-white-50">&copy; 2026 Sooptha A D. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{% static 'js/main.js' %}"></script>
+
+<footer class="site-footer">
+  <p>&copy; 2026 Sooptha A D. All rights reserved.</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+function openProject(title, desc, tech) {
+  document.getElementById('modalTitle').innerText = title;
+  document.getElementById('modalDesc').innerText = desc;
+  document.getElementById('modalTech').innerText = tech;
+
+  var modal = new bootstrap.Modal(document.getElementById('projectModal'));
+  modal.show();
+}
+</script>
+
+</body>
+</html>

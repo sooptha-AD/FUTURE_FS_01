@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#eef6ff"/>
+  <g fill="#cfe9ff">
+    <rect x="40" y="40" width="240" height="120" rx="8"/>
+    <rect x="320" y="40" width="240" height="120" rx="8"/>
+  </g>
+  <text x="50%" y="74%" text-anchor="middle" fill="#7fbfff" font-size="20" font-family="Inter, Arial, sans-serif">Project image placeholder</text>
+</svg>
